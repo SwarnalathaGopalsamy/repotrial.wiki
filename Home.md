@@ -14,3 +14,9 @@ _This is italics._
 
 - listing
   - listing
+
+1. Item 1.
+2. Item 2.
+   1. Number 1.
+   2. Number 2.
+1. 1. Item 2.
